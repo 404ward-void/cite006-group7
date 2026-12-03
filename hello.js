@@ -22,3 +22,4 @@ function needsWater(list) {
 }
 
 console.log("Water these:", needsWater(readings).map((p) => p.name));
+// Plants below moisture 30 are flagged as needing water.
