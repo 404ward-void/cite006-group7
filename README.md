@@ -19,3 +19,4 @@ It tells them which plants need water so they never forget.
 | Anne Arbolente  | Frontend developer |
 | Francheska Diaz | Backend developer |
 | Howard Cascayo  | Documentation and tester |
+PlantPal helps users never forget to water their plants.
