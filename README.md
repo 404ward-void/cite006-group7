@@ -20,3 +20,6 @@ It tells them which plants need water so they never forget.
 | Francheska Diaz | Backend developer |
 | Howard Cascayo  | Documentation and tester |
 PlantPal helps users never forget to water their plants.
+
+## How to run
+Run node hello.js in the terminal.
